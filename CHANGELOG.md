@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.1
+
+- The bottom of every dashboard page now shows how to reach me: add **deek** as
+  a friend on Discord and send a message request that mentions Noshi (for a bug, attach the
+  log file from Setup → Log). It also links to my Twitch channel, to every Noshi release and
+  to this version's release notes. The **?** button at the right end of the page tabs shows
+  the same help from anywhere. The links are also in README.txt.
+- Made with 💙. Looking to tip me? Please give it to your local animal shelter instead. 🐶🐱
+
 ## 1.1.0
 
 New looks for name tags, updates from inside Noshi, and no more console window.
